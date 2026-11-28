@@ -1,5 +1,5 @@
 {
-  "buildCommand": "npm run build --workspace=web",
+  "buildCommand": "npm run db:generate --workspace=@vibe/database && npm run build --workspace=web",
   "outputDirectory": "apps/web/.next",
   "framework": "nextjs"
 }
